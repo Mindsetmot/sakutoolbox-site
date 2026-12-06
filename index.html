@@ -17,35 +17,122 @@
 </div></header>
 <main class="wrap">
 
+<style>
+.grid{gap:10px;margin:8px 0}.grid .card{margin:0;padding:12px 16px}
+.grid b{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.ic{width:20px;height:20px;color:var(--pink);flex:none}
+.card h3+p{margin:0 0 6px}.card p{margin:6px 0}.card ul{margin:6px 0 10px}
+.hero{padding:36px 0 12px}
+</style>
 <section class="hero">
 <div class="logo"></div>
 <h1><span class="grad">SakuToolbox</span></h1>
-<p lang="id">Kotak perkakas serbaguna untuk Android: edit subtitle, ekstrak subtitle dari video, baca info metadata video, dan lainnya, semuanya diproses langsung di HP kamu.</p>
-<p lang="en">An all-in-one toolbox for Android: edit subtitles, extract subtitles from videos, read video metadata, and more. Everything is processed right on your phone.</p>
+<p lang="id">Kotak perkakas subtitle &amp; video untuk Android. Edit, ekstrak, dan ubah subtitle langsung di HP, tanpa akun, tanpa iklan, tanpa upload.</p>
+<p lang="en">A subtitle &amp; video toolbox for Android. Edit, extract and convert subtitles right on your phone: no account, no ads, no uploads.</p>
 <a class="btn" data-dl href="#"><span lang="id">Unduh APK untuk Android</span><span lang="en">Download APK for Android</span></a>
-<p class="meta">v1.0.0 · build 51226 · Android 7.0+</p>
+<p class="meta"><span data-ver></span>Android 7.0+ · <span lang="id">Gratis</span><span lang="en">Free</span></p>
 </section>
 
-<h2><span lang="id">Tool yang tersedia</span><span lang="en">Available tools</span></h2>
 <div class="grid">
-<div class="card"><b>Editor Subtitle</b><span lang="id">Edit SRT/ASS dengan pratinjau video, gestur geser &amp; ketuk dua kali, dan sinkronisasi waktu.</span><span lang="en">Edit SRT/ASS with video preview, swipe &amp; double-tap gestures, and time sync.</span></div>
-<div class="card"><b>Ekstrak Subtitle</b><span lang="id">Ambil subtitle dari MKV/WebM dan konversi ASS ke SRT.</span><span lang="en">Pull subtitles out of MKV/WebM and convert ASS to SRT.</span></div>
-<div class="card"><b>Info Video</b><span lang="id">Baca metadata MKV, MP4, MOV, AVI, dan format lain tanpa upload ke mana pun.</span><span lang="en">Read metadata of MKV, MP4, MOV, AVI and more, with no upload anywhere.</span></div>
+<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span lang="id">Privat</span><span lang="en">Private</span></b><span lang="id">File diproses di perangkatmu. Tidak ada yang diunggah.</span><span lang="en">Files are processed on your device. Nothing is uploaded.</span></div>
+<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span lang="id">Ringan &amp; cepat</span><span lang="en">Light &amp; fast</span></b><span lang="id">Tanpa akun dan tanpa iklan. Langsung pakai.</span><span lang="en">No account, no ads. Just open and use.</span></div>
+<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span lang="id">Dua bahasa</span><span lang="en">Two languages</span></b><span lang="id">Antarmuka Indonesia dan English.</span><span lang="en">Indonesian and English interface.</span></div>
+</div>
+
+<h2><span lang="id">Tool Utama</span><span lang="en">Main Tools</span></h2>
+
+<div class="card">
+<h3 style="font-size:18px;margin:14px 0 4px">Subtitle Editor</h3>
+<p lang="id">Edit subtitle sambil menonton videonya, lengkap dengan teks yang tampil di atas video secara langsung.</p>
+<p lang="en">Edit subtitles while watching the video, with your text shown live on top of the footage.</p>
+<ul lang="id">
+<li>Pratinjau video dengan gestur: ketuk dua kali untuk putar/jeda, ketuk dua kali di kiri/kanan untuk loncat 5 detik, geser untuk maju/mundur</li>
+<li>Edit teks dan timestamp tiap baris, tambah atau hapus baris</li>
+<li>Sinkronisasi waktu: samakan timestamp sebuah baris dengan baris di atasnya, berguna untuk lirik asli + terjemahan</li>
+<li>Undo dan redo</li>
+<li>Atur ukuran font, outline, warna, dan posisi teks</li>
+</ul>
+<ul lang="en">
+<li>Video preview with gestures: double-tap to play/pause, double-tap left/right to skip 5 seconds, swipe to seek</li>
+<li>Edit text and timestamps per line, add or delete lines</li>
+<li>Time sync: match a line's timestamp to the line above it, handy for original + translated lyrics</li>
+<li>Undo and redo</li>
+<li>Adjust font size, outline, color and text position</li>
+</ul>
+</div>
+
+<div class="card">
+<h3 style="font-size:18px;margin:14px 0 4px">Extract Subtitles</h3>
+<p lang="id">Ambil track subtitle dari dalam video tanpa perlu komputer.</p>
+<p lang="en">Pull subtitle tracks out of a video without needing a computer.</p>
+<ul lang="id">
+<li>Mendukung video MKV dan WebM</li>
+<li>Lihat daftar track subtitle (bahasa dan judul), lalu pilih yang mau diambil</li>
+<li>Simpan sebagai SRT, ASS, atau VTT</li>
+<li>Konversi ASS ke SRT dengan perilaku mirip FFmpeg, termasuk posisi teks dari style</li>
+</ul>
+<ul lang="en">
+<li>Supports MKV and WebM videos</li>
+<li>See the list of subtitle tracks (language and title), then pick the one you want</li>
+<li>Save as SRT, ASS or VTT</li>
+<li>ASS to SRT conversion that behaves like FFmpeg, including text position from styles</li>
+</ul>
+</div>
+
+<div class="card">
+<h3 style="font-size:18px;margin:14px 0 4px">Convert Subtitles</h3>
+<p lang="id">Ubah format subtitle dalam beberapa ketukan.</p>
+<p lang="en">Change subtitle formats in a few taps.</p>
+<ul lang="id">
+<li>Konversi antar SRT, VTT, dan ASS</li>
+<li>Untuk ASS ke format lain, pilih sendiri elemen gaya yang dipertahankan</li>
+<li>Hasil disimpan ke folder SakuToolbox atau folder pilihanmu</li>
+</ul>
+<ul lang="en">
+<li>Convert between SRT, VTT and ASS</li>
+<li>For ASS to other formats, choose which style elements to keep</li>
+<li>Results are saved to the SakuToolbox folder or a folder you choose</li>
+</ul>
+</div>
+
+<p class="meta" lang="id">Masih ada tool lain di dalam aplikasi, seperti Info Video dan Rapikan Subtitle, dan daftarnya akan terus bertambah.</p>
+<p class="meta" lang="en">There are more tools inside the app, such as Video Info and Clean Subtitles, and the list keeps growing.</p>
+
+<h2><span lang="id">Cara kerja</span><span lang="en">How it works</span></h2>
+<div class="card">
+<ol>
+<li lang="id"><b>Pilih file</b> video atau subtitle dari penyimpanan HP.</li>
+<li lang="id"><b>Pakai tool</b> yang kamu butuhkan. Semua berjalan di perangkat.</li>
+<li lang="id"><b>Simpan hasilnya</b> ke folder SakuToolbox, atau folder lain yang kamu izinkan. Riwayat file keluaran ada di tab File Keluaran.</li>
+<li lang="en"><b>Pick a file</b>: a video or subtitle from your phone storage.</li>
+<li lang="en"><b>Use a tool</b> you need. Everything runs on-device.</li>
+<li lang="en"><b>Save the result</b> to the SakuToolbox folder, or another folder you allow. Your output history lives in the Output Files tab.</li>
+</ol>
 </div>
 
 <h2><span lang="id">Cara pasang</span><span lang="en">How to install</span></h2>
 <div class="card">
 <ol>
 <li lang="id">Unduh file APK lewat tombol di atas.</li>
-<li lang="id">Buka file tersebut. Jika diminta, izinkan "Instal dari sumber ini" untuk browser/file manager kamu.</li>
+<li lang="id">Buka file tersebut. Jika diminta, izinkan "Instal dari sumber ini" untuk browser atau file manager kamu.</li>
 <li lang="id">Ikuti proses pemasangan, lalu buka SakuToolbox.</li>
 <li lang="en">Download the APK file with the button above.</li>
-<li lang="en">Open it. If asked, allow "Install from this source" for your browser/file manager.</li>
+<li lang="en">Open it. If asked, allow "Install from this source" for your browser or file manager.</li>
 <li lang="en">Follow the installer, then open SakuToolbox.</li>
 </ol>
 </div>
-<p class="meta" lang="id">Aplikasi ini masih tahap beta. Kritik dan saran bisa dikirim lewat menu Pengaturan &gt; Feedback di dalam aplikasi.</p>
-<p class="meta" lang="en">This app is in beta. Send feedback via Settings &gt; Feedback inside the app.</p>
+
+<h2><span lang="id">Tanya jawab</span><span lang="en">FAQ</span></h2>
+<div class="card">
+<p lang="id"><b>Apakah gratis?</b><br>Ya, gratis dan tanpa iklan.</p>
+<p lang="id"><b>Apakah file saya diunggah ke server?</b><br>Tidak. Semua diproses di perangkatmu. Satu-satunya fitur yang memakai internet adalah pengiriman feedback. Detailnya ada di <a href="/privacy_policy/">Kebijakan Privasi</a>.</p>
+<p lang="id"><b>Aplikasi ini masih beta?</b><br>Ya. Kalau menemukan bug atau punya saran, kirim lewat Pengaturan &gt; Feedback di aplikasi.</p>
+<p lang="id"><b>Versi Android minimum?</b><br>Android 7.0 ke atas.</p>
+<p lang="en"><b>Is it free?</b><br>Yes, free and ad-free.</p>
+<p lang="en"><b>Are my files uploaded to a server?</b><br>No. Everything is processed on your device. The only feature that uses the internet is sending feedback. Details in the <a href="/privacy_policy/">Privacy Policy</a>.</p>
+<p lang="en"><b>Is this still beta?</b><br>Yes. If you find a bug or have a suggestion, send it via Settings &gt; Feedback in the app.</p>
+<p lang="en"><b>Minimum Android version?</b><br>Android 7.0 and up.</p>
+</div>
 
 </main>
 <footer><div class="wrap">

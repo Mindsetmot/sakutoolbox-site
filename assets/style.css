@@ -6,7 +6,7 @@ a{color:var(--pink)}
 header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,14,18,.92);backdrop-filter:blur(8px);z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800}
-.logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--pink),var(--orange))}
+.logo{width:28px;height:28px;border-radius:8px;background:url(/assets/icon.png) center/cover no-repeat,linear-gradient(135deg,var(--pink),var(--orange))}
 .lang{display:flex;gap:4px}
 .lang button{background:none;border:1px solid var(--line);color:var(--dim);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
 html[data-lang=id] .lang [data-set=id],html[data-lang=en] .lang [data-set=en]{color:#fff;border-color:var(--pink);background:rgba(255,77,141,.15)}
