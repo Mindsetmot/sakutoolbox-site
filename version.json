@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "app": {
+    "name": "SakuToolbox",
+    "package": "id.sakuverse.toolbox"
+  },
+  "latest_version": {
+    "version": "1.1.0",
+    "version_code": 2,
+    "build": "71226",
+    "release_date": "2026-12-07",
+    "minimum_android": "7.0",
+    "download_url": "https://github.com/Mindsetmot/sakutoolbox-site/releases/latest/download/SakuToolbox.apk",
+    "file_size": 69735582,
+    "sha256": "46c24762413aaffbc794a37ca77554ed67528acec45f5a3f82eca9fe46e3a968",
+    "changelog": {
+      "id": [
+        "Editor Subtitle: kontrol video diganti gestur (ketuk dua kali untuk putar/jeda, ketuk dua kali di sisi kiri/kanan untuk loncat 5 detik, geser untuk maju/mundur).",
+        "Editor Subtitle: area edit lebih lega, teks subtitle memakai font Comic Relief dengan outline lebih rapi, ukuran bawaan 30.",
+        "Editor Subtitle: kolom timestamp tidak lagi memilih semua teks saat diketuk.",
+        "Editor Subtitle: tombol Sinkron Waktu untuk menyamakan timestamp dengan baris di atasnya.",
+        "Folder keluaran bawaan SakuToolbox, dengan permintaan izin saat pertama kali menyimpan.",
+        "Feedback sudah berfungsi, halaman Tentang baru, serta tampilan Beranda dan File Keluaran yang lebih bersih."
+      ],
+      "en": [
+        "Subtitle Editor: video controls are now gestures (double-tap to play/pause, double-tap the left/right side to skip 5 seconds, swipe to seek).",
+        "Subtitle Editor: roomier edit area, subtitle text in Comic Relief with a cleaner outline, default size 30.",
+        "Subtitle Editor: timestamp fields no longer select all text when tapped.",
+        "Subtitle Editor: a Time Sync button matches a row's timestamp to the row above.",
+        "Default output folder is SakuToolbox, with an access prompt the first time you save.",
+        "Feedback works, a new About page, and a cleaner Home and Output Files."
+      ]
+    }
+  },
+  "update_settings": {
+    "enabled": true,
+    "min_version_code": 1
+  }
+}
