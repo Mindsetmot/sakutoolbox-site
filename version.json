@@ -5,30 +5,30 @@
     "package": "id.sakuverse.toolbox"
   },
   "latest_version": {
-    "version": "1.1.0",
-    "version_code": 2,
-    "build": "71226",
-    "release_date": "2026-12-07",
+    "version": "1.1.1",
+    "version_code": 3,
+    "build": "101226",
+    "release_date": "2026-12-10",
     "minimum_android": "7.0",
     "download_url": "https://github.com/Mindsetmot/sakutoolbox-site/releases/latest/download/SakuToolbox.apk",
-    "file_size": 69735582,
-    "sha256": "46c24762413aaffbc794a37ca77554ed67528acec45f5a3f82eca9fe46e3a968",
+    "file_size": 69793886,
+    "sha256": "31f350ce4b4fccb3a029d09d94bd8a3f5ef72f054337e582610fb6d08f64d5bd",
     "changelog": {
       "id": [
-        "Editor Subtitle: kontrol video diganti gestur (ketuk dua kali untuk putar/jeda, ketuk dua kali di sisi kiri/kanan untuk loncat 5 detik, geser untuk maju/mundur).",
-        "Editor Subtitle: area edit lebih lega, teks subtitle memakai font Comic Relief dengan outline lebih rapi, ukuran bawaan 30.",
-        "Editor Subtitle: kolom timestamp tidak lagi memilih semua teks saat diketuk.",
-        "Editor Subtitle: tombol Sinkron Waktu untuk menyamakan timestamp dengan baris di atasnya.",
-        "Folder keluaran bawaan SakuToolbox, dengan permintaan izin saat pertama kali menyimpan.",
-        "Feedback sudah berfungsi, halaman Tentang baru, serta tampilan Beranda dan File Keluaran yang lebih bersih."
+        "Tool baru Geser Waktu Subtitle: tunda atau majukan timestamp subtitle, untuk semua baris atau rentang baris tertentu, dengan pratinjau sebelum disimpan.",
+        "Editor Subtitle: menu Geser waktu di Pengaturan (bisa di-Undo) dan visualizer audio untuk menampilkan gelombang suara, menandai Mulai/Selesai, lalu menambah baris subtitle baru yang pas dengan suaranya.",
+        "Editor Subtitle: navigasi baris (lompat ke nomor tertentu, ke baris paling atas dan paling bawah), konfirmasi sebelum keluar termasuk lewat tombol back, serta dialog hapus dan keluar yang didesain ulang.",
+        "Aplikasi membuka kembali Editor Subtitle jika sempat dimatikan sistem saat dipakai.",
+        "Perbaikan: Ekstrak Subtitle dan Info Video gagal membaca file dari Galeri, Terbaru, atau Unduhan. Pesan kesalahan juga dibuat lebih jelas.",
+        "Feedback kini menyertakan info perangkat dan dikirim lewat server perantara dengan pembatasan kiriman untuk mencegah spam."
       ],
       "en": [
-        "Subtitle Editor: video controls are now gestures (double-tap to play/pause, double-tap the left/right side to skip 5 seconds, swipe to seek).",
-        "Subtitle Editor: roomier edit area, subtitle text in Comic Relief with a cleaner outline, default size 30.",
-        "Subtitle Editor: timestamp fields no longer select all text when tapped.",
-        "Subtitle Editor: a Time Sync button matches a row's timestamp to the row above.",
-        "Default output folder is SakuToolbox, with an access prompt the first time you save.",
-        "Feedback works, a new About page, and a cleaner Home and Output Files."
+        "New Shift Subtitle Timing tool: delay or advance subtitle timestamps for every row or a range of rows, with a preview before saving.",
+        "Subtitle Editor: a Shift timing menu in Settings (undoable) and an audio visualizer that shows the sound waveform, lets you mark Start/End, and add a new subtitle line that fits the sound.",
+        "Subtitle Editor: row navigation (jump to a specific number, to the first and last row), a confirmation before leaving including with the back button, and redesigned delete and leave dialogs.",
+        "The app reopens the Subtitle Editor if the system closed it while you were using it.",
+        "Fix: Extract Subtitles and Video Info failed to read files from Gallery, Recent, or Downloads. Error messages are also clearer.",
+        "Feedback now includes device info and goes through an intermediary server with rate limiting to prevent spam."
       ]
     }
   },
