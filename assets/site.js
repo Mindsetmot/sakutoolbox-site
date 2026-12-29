@@ -16,7 +16,7 @@
   document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(b)set(b.getAttribute('data-set'))});
   document.querySelectorAll('[data-dl]').forEach(function(a){a.href=DOWNLOAD_URL});
   if(window.fetch&&document.querySelector('[data-ver]')){
-    fetch('/version.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(j){
+    fetch('/version-native.json?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(j){
       if(!j||!j.latest_version)return;
       info=j.latest_version;
       if(info.download_url)document.querySelectorAll('[data-dl]').forEach(function(a){a.href=info.download_url});
