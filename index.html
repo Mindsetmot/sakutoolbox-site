@@ -4,42 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Home · SakuToolbox</title>
-<meta name="description" content="SakuToolbox: subtitle editor, subtitle extractor and video info tools for Android.">
-<meta name="theme-color" content="#0e0e12">
+<meta name="description" content="SakuToolbox: subtitle editor, ASS editor, subtitle extractor, converter and video info tools for Android.">
+<meta name="theme-color" content="#1A1D20">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff4d8d'/%3E%3Cstop offset='1' stop-color='%23ff8a3d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 <script>try{var l=localStorage.getItem('saku-lang')||((navigator.language||'id').toLowerCase().indexOf('id')===0?'id':'en');document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l}catch(e){}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="./"><span class="logo"></span>SakuToolbox</a>
+<a class="brand" href="./"><span class="logo"></span>Saku<b>Toolbox</b></a>
 <div class="lang"><button data-set="id">ID</button><button data-set="en">EN</button></div>
 </div></header>
 <main class="wrap">
 
 <style>
-.grid{gap:10px;margin:8px 0}.grid .card{margin:0;padding:12px 16px}
-.grid b{display:flex;align-items:center;gap:8px;margin-bottom:4px}
-.ic{width:20px;height:20px;color:var(--pink);flex:none}
+.ic{width:20px;height:20px;color:var(--accent);flex:none;vertical-align:-4px;margin-right:8px}
 .card h3+p{margin:0 0 6px}.card p{margin:6px 0}.card ul{margin:6px 0 10px}
-.hero{padding:36px 0 12px}
+.feat b{display:flex;align-items:center}
 </style>
-<section class="hero">
-<div class="logo"></div>
-<h1><span class="grad">SakuToolbox</span></h1>
-<p lang="id">Kotak perkakas subtitle &amp; video untuk Android. Edit, ekstrak, dan ubah subtitle langsung di HP, tanpa akun, tanpa iklan, tanpa upload.</p>
-<p lang="en">A subtitle &amp; video toolbox for Android. Edit, extract and convert subtitles right on your phone: no account, no ads, no uploads.</p>
-<a class="btn" data-dl href="#"><span lang="id">Unduh APK untuk Android</span><span lang="en">Download APK for Android</span></a>
+
+<section class="banner">
+<div class="txt">
+<span class="name">Saku<b>Toolbox</b></span>
+<h1><span lang="id">Selamat datang!</span><span lang="en">Welcome!</span></h1>
+<p lang="id">Kotak perkakas subtitle &amp; video untuk Android. Tanpa akun, tanpa iklan, tanpa upload.</p>
+<p lang="en">A subtitle &amp; video toolbox for Android. No account, no ads, no uploads.</p>
+<a class="btn" data-dl href="#"><span lang="id">Unduh APK</span><span lang="en">Download APK</span></a>
 <p class="meta"><span data-ver></span>Android 7.0+ · <span lang="id">Gratis</span><span lang="en">Free</span></p>
+</div>
+<img src="assets/mascot.webp" alt="">
 </section>
 
-<div class="grid">
+<div class="grid feat">
 <div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span lang="id">Privat</span><span lang="en">Private</span></b><span lang="id">File diproses di perangkatmu. Tidak ada yang diunggah.</span><span lang="en">Files are processed on your device. Nothing is uploaded.</span></div>
-<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span lang="id">Ringan &amp; cepat</span><span lang="en">Light &amp; fast</span></b><span lang="id">Tanpa akun dan tanpa iklan. Langsung pakai.</span><span lang="en">No account, no ads. Just open and use.</span></div>
-<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span lang="id">Dua bahasa</span><span lang="en">Two languages</span></b><span lang="id">Antarmuka Indonesia dan English.</span><span lang="en">Indonesian and English interface.</span></div>
+<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span lang="id">Native &amp; cepat</span><span lang="en">Native &amp; fast</span></b><span lang="id">Dibangun native dengan Kotlin dan Jetpack Compose. Langsung pakai.</span><span lang="en">Built natively with Kotlin and Jetpack Compose. Just open and use.</span></div>
+<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span lang="id">Dua bahasa</span><span lang="en">Two languages</span></b><span lang="id">Antarmuka Indonesia dan English, mengikuti bahasa perangkat.</span><span lang="en">Indonesian and English interface, following your device language.</span></div>
+<div class="card"><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span lang="id">Tema terang &amp; gelap</span><span lang="en">Light &amp; dark theme</span></b><span lang="id">Ikut tema perangkat atau pilih sendiri di Pengaturan.</span><span lang="en">Follow the device theme or pick one in Settings.</span></div>
 </div>
 
-<h2><span lang="id">Tool Utama</span><span lang="en">Main Tools</span></h2>
+<h2><span lang="id">Semua Tool</span><span lang="en">All Tools</span></h2>
+<div class="tools">
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 15h4"/><path d="M15 15h2"/><path d="M7 11h2"/><path d="M13 11h4"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">Editor Subtitle</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">Subtitle Editor</span></b><span lang="id">Edit, sinkronisasi, dan ubah subtitle dengan mudah.</span><span lang="en">Edit, sync, and convert subtitles with ease.</span></div></div>
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M7 15h4"/><path d="M15 15h2"/><path d="M7 11h2"/><path d="M13 11h4"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">ASS Editor</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">ASS Editor</span></b><span lang="id">Edit subtitle ASS dengan render libass, font, dan tag override.</span><span lang="en">Edit ASS subtitles with libass rendering, fonts, and override tags.</span></div></div>
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9.5 14.5L12 17l2.5-2.5"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">Ekstrak Subtitle</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">Extract Subtitles</span></b><span lang="id">Ambil track subtitle dari video MKV.</span><span lang="en">Pull subtitle tracks out of MKV videos.</span></div></div>
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L14 10"/><path d="M12 8l4 4"/><path d="M19 3v4"/><path d="M17 5h4"/><path d="M20 14v3"/><path d="M18.5 15.5h3"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">Rapikan Subtitle</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">Clean Subtitles</span></b><span lang="id">Bersihkan tag, spasi, dan baris kosong.</span><span lang="en">Remove tags, extra spaces, and empty lines.</span></div></div>
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">Ubah Subtitle</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">Convert Subtitles</span></b><span lang="id">Ubah format SRT, VTT, dan ASS.</span><span lang="en">Convert between SRT, VTT, and ASS.</span></div></div>
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0z"/><path d="M12 7v5l3 2"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">Geser Waktu Subtitle</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">Shift Subtitle Timing</span></b><span lang="id">Tambah atau kurangi waktu semua baris.</span><span lang="en">Add or subtract time on every line.</span></div></div>
+<div class="tool"><div class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M10 12v5l4-2.5z"/></svg></div><div><b><span lang="id" style="display:inline;color:inherit;font-size:inherit">Info Video</span><span lang="en" style="display:inline;color:inherit;font-size:inherit">Video Info</span></b><span lang="id">Lihat detail video dan semua track di dalamnya.</span><span lang="en">See video details and every track inside.</span></div></div>
+</div>
+<p class="meta" lang="id">Daftar tool akan terus bertambah.</p>
+<p class="meta" lang="en">The list of tools keeps growing.</p>
+
+<h2><span lang="id">Sorotan</span><span lang="en">Highlights</span></h2>
 
 <div class="card">
 <h3 style="font-size:18px;margin:14px 0 4px">Subtitle Editor</h3>
@@ -47,56 +63,51 @@
 <p lang="en">Edit subtitles while watching the video, with your text shown live on top of the footage.</p>
 <ul lang="id">
 <li>Pratinjau video dengan gestur: ketuk dua kali untuk putar/jeda, ketuk dua kali di kiri/kanan untuk loncat 5 detik, geser untuk maju/mundur</li>
-<li>Edit teks dan timestamp tiap baris, tambah atau hapus baris</li>
-<li>Sinkronisasi waktu: samakan timestamp sebuah baris dengan baris di atasnya, berguna untuk lirik asli + terjemahan</li>
-<li>Undo dan redo</li>
-<li>Atur ukuran font, outline, warna, dan posisi teks</li>
+<li>Edit teks dan timestamp tiap baris, tambah atau hapus baris, lompat ke baris tertentu</li>
+<li>Geser waktu semua baris atau rentang tertentu langsung di editor, dengan Undo dan Redo</li>
+<li>Draf tersimpan otomatis dan konfirmasi sebelum keluar</li>
 </ul>
 <ul lang="en">
 <li>Video preview with gestures: double-tap to play/pause, double-tap left/right to skip 5 seconds, swipe to seek</li>
-<li>Edit text and timestamps per line, add or delete lines</li>
-<li>Time sync: match a line's timestamp to the line above it, handy for original + translated lyrics</li>
-<li>Undo and redo</li>
-<li>Adjust font size, outline, color and text position</li>
+<li>Edit text and timestamps per line, add or delete lines, jump to a specific line</li>
+<li>Shift the timing of every line or a range right in the editor, with Undo and Redo</li>
+<li>Drafts are saved automatically, with a confirmation before leaving</li>
 </ul>
 </div>
 
 <div class="card">
-<h3 style="font-size:18px;margin:14px 0 4px">Extract Subtitles</h3>
-<p lang="id">Ambil track subtitle dari dalam video tanpa perlu komputer.</p>
-<p lang="en">Pull subtitle tracks out of a video without needing a computer.</p>
+<h3 style="font-size:18px;margin:14px 0 4px">ASS Editor</h3>
+<p lang="id">Edit subtitle ASS dengan render akurat dari libass, termasuk karaoke dan animasi.</p>
+<p lang="en">Edit ASS subtitles with accurate libass rendering, including karaoke and animation.</p>
 <ul lang="id">
-<li>Mendukung video MKV dan WebM</li>
-<li>Lihat daftar track subtitle (bahasa dan judul), lalu pilih yang mau diambil</li>
-<li>Simpan sebagai SRT, ASS, atau VTT</li>
-<li>Konversi ASS ke SRT dengan perilaku mirip FFmpeg, termasuk posisi teks dari style</li>
+<li>Pratinjau video dengan subtitle ASS yang dirender langsung</li>
+<li>Font otomatis dari folder pilihanmu</li>
+<li>Edit baris layar penuh, sisipkan baris di tengah, undo dan redo</li>
+<li>Seek bar bertanda subtitle dan info kecepatan baca (CPS)</li>
 </ul>
 <ul lang="en">
-<li>Supports MKV and WebM videos</li>
-<li>See the list of subtitle tracks (language and title), then pick the one you want</li>
-<li>Save as SRT, ASS or VTT</li>
-<li>ASS to SRT conversion that behaves like FFmpeg, including text position from styles</li>
+<li>Video preview with ASS subtitles rendered live</li>
+<li>Fonts loaded automatically from a folder you choose</li>
+<li>Full-screen line editing, insert lines in the middle, undo and redo</li>
+<li>Seek bar with subtitle markers and reading speed (CPS) info</li>
 </ul>
 </div>
 
 <div class="card">
-<h3 style="font-size:18px;margin:14px 0 4px">Convert Subtitles</h3>
-<p lang="id">Ubah format subtitle dalam beberapa ketukan.</p>
-<p lang="en">Change subtitle formats in a few taps.</p>
+<h3 style="font-size:18px;margin:14px 0 4px">Extract Subtitles &amp; Video Info</h3>
+<p lang="id">Ambil subtitle dan lihat isi video tanpa perlu komputer.</p>
+<p lang="en">Pull subtitles out and inspect a video without needing a computer.</p>
 <ul lang="id">
-<li>Konversi antar SRT, VTT, dan ASS</li>
-<li>Untuk ASS ke format lain, pilih sendiri elemen gaya yang dipertahankan</li>
-<li>Hasil disimpan ke folder SakuToolbox atau folder pilihanmu</li>
+<li>Ekstrak track subtitle dari video MKV dan WebM, simpan sebagai SRT, ASS, atau VTT</li>
+<li>Lihat info video: format, durasi, bitrate, serta semua track video, audio, dan subtitle (MKV, WebM, MP4, M4V, MOV, 3GP, AVI)</li>
+<li>Rapikan, ubah format, dan geser waktu subtitle lewat tool tersendiri</li>
 </ul>
 <ul lang="en">
-<li>Convert between SRT, VTT and ASS</li>
-<li>For ASS to other formats, choose which style elements to keep</li>
-<li>Results are saved to the SakuToolbox folder or a folder you choose</li>
+<li>Extract subtitle tracks from MKV and WebM videos and save them as SRT, ASS or VTT</li>
+<li>See video info: format, duration, bitrate, and every video, audio and subtitle track (MKV, WebM, MP4, M4V, MOV, 3GP, AVI)</li>
+<li>Clean, convert and shift subtitle timing with their own tools</li>
 </ul>
 </div>
-
-<p class="meta" lang="id">Masih ada tool lain di dalam aplikasi, seperti Info Video dan Rapikan Subtitle, dan daftarnya akan terus bertambah.</p>
-<p class="meta" lang="en">There are more tools inside the app, such as Video Info and Clean Subtitles, and the list keeps growing.</p>
 
 <h2><span lang="id">Cara kerja</span><span lang="en">How it works</span></h2>
 <div class="card">
@@ -125,15 +136,16 @@
 <h2><span lang="id">Tanya jawab</span><span lang="en">FAQ</span></h2>
 <div class="card">
 <p lang="id"><b>Apakah gratis?</b><br>Ya, gratis dan tanpa iklan.</p>
-<p lang="id"><b>Apakah file saya diunggah ke server?</b><br>Tidak. Semua diproses di perangkatmu. Satu-satunya fitur yang memakai internet adalah pengiriman feedback. Detailnya ada di <a href="/privacy_policy/">Kebijakan Privasi</a>.</p>
+<p lang="id"><b>Apakah file saya diunggah ke server?</b><br>Tidak. Semua diproses di perangkatmu. Aplikasi hanya memakai internet untuk mengirim feedback (kalau kamu kirim) dan memeriksa pembaruan. Detailnya ada di <a href="/privacy_policy/">Kebijakan Privasi</a>.</p>
 <p lang="id"><b>Aplikasi ini masih beta?</b><br>Ya. Kalau menemukan bug atau punya saran, kirim lewat Pengaturan &gt; Feedback di aplikasi.</p>
+<p lang="id"><b>Bagaimana dengan SakuToolbox versi lama?</b><br>Versi native ini memakai ID aplikasi berbeda, jadi tidak menimpa versi lama (React Native) dan bisa terpasang berdampingan. Kalau versi lama masih ada, aplikasi akan menyarankan untuk menghapusnya.</p>
 <p lang="id"><b>Versi Android minimum?</b><br>Android 7.0 ke atas.</p>
 <p lang="en"><b>Is it free?</b><br>Yes, free and ad-free.</p>
-<p lang="en"><b>Are my files uploaded to a server?</b><br>No. Everything is processed on your device. The only feature that uses the internet is sending feedback. Details in the <a href="/privacy_policy/">Privacy Policy</a>.</p>
+<p lang="en"><b>Are my files uploaded to a server?</b><br>No. Everything is processed on your device. The app only uses the internet to send feedback (when you send it) and to check for updates. Details in the <a href="/privacy_policy/">Privacy Policy</a>.</p>
 <p lang="en"><b>Is this still beta?</b><br>Yes. If you find a bug or have a suggestion, send it via Settings &gt; Feedback in the app.</p>
+<p lang="en"><b>What about the old SakuToolbox?</b><br>This native version uses a different app ID, so it does not overwrite the old (React Native) version and they can be installed side by side. If the old one is still installed, the app will suggest uninstalling it.</p>
 <p lang="en"><b>Minimum Android version?</b><br>Android 7.0 and up.</p>
 </div>
-
 </main>
 <footer><div class="wrap">
 <div>
