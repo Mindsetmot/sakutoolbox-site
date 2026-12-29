@@ -8,10 +8,8 @@
     var v=document.querySelector('[data-ver]');
     if(!v||!info||!info.version)return;
     var p=['v'+info.version];
-    if(info.release_date){var dt=new Date(info.release_date+'T00:00:00');
-      if(!isNaN(dt))p.push(dt.toLocaleDateString(d.lang==='id'?'id-ID':'en-US',{day:'numeric',month:'short',year:'numeric'}))}
     if(info.file_size>0)p.push((info.file_size/1048576).toFixed(1)+' MB');
-    v.textContent=p.join(' · ')+' · ';
+    v.textContent=p.join(' · ');
   }
   function set(x){d.setAttribute('data-lang',x);d.lang=x;try{localStorage.setItem(k,x)}catch(e){}render()}
   set(l);
