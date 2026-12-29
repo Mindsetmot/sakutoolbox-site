@@ -5,30 +5,31 @@
     "package": "id.sakuverse.toolbox"
   },
   "latest_version": {
-    "version": "1.1.1",
-    "version_code": 3,
-    "build": "101226",
-    "release_date": "2026-12-10",
+    "version": "2.0.0-alpha6",
+    "version_code": 6,
+    "release_date": "2026-12-29",
     "minimum_android": "7.0",
     "download_url": "https://github.com/Mindsetmot/sakutoolbox-site/releases/latest/download/SakuToolbox.apk",
-    "file_size": 69793886,
-    "sha256": "31f350ce4b4fccb3a029d09d94bd8a3f5ef72f054337e582610fb6d08f64d5bd",
+    "file_size": 18467283,
+    "md5": "a969d23c76210e3c85ae5d0293195785",
     "changelog": {
       "id": [
-        "Tool baru Geser Waktu Subtitle: tunda atau majukan timestamp subtitle, untuk semua baris atau rentang baris tertentu, dengan pratinjau sebelum disimpan.",
-        "Editor Subtitle: menu Geser waktu di Pengaturan (bisa di-Undo) dan visualizer audio untuk menampilkan gelombang suara, menandai Mulai/Selesai, lalu menambah baris subtitle baru yang pas dengan suaranya.",
-        "Editor Subtitle: navigasi baris (lompat ke nomor tertentu, ke baris paling atas dan paling bawah), konfirmasi sebelum keluar termasuk lewat tombol back, serta dialog hapus dan keluar yang didesain ulang.",
-        "Aplikasi membuka kembali Editor Subtitle jika sempat dimatikan sistem saat dipakai.",
-        "Perbaikan: Ekstrak Subtitle dan Info Video gagal membaca file dari Galeri, Terbaru, atau Unduhan. Pesan kesalahan juga dibuat lebih jelas.",
-        "Feedback kini menyertakan info perangkat dan dikirim lewat server perantara dengan pembatasan kiriman untuk mencegah spam."
+        "Penting: SakuToolbox kini berupa aplikasi native baru. Tombol \"Update sekarang\" mengunduh aplikasi baru yang dipasang terpisah, bukan menimpa aplikasi ini. Versi lama ini tidak akan diperbarui lagi, jadi setelah yakin, hapus versi lama.",
+        "Migrasi total dari React Native/Expo ke aplikasi native Kotlin + Jetpack Compose, dibangun ulang alat demi alat dengan tampilan yang tetap sama. Ukuran aplikasi juga jauh lebih kecil.",
+        "Aplikasi ini memakai ID berbeda (id.sakuverse.sakutoolbox), jadi bisa terpasang berdampingan dengan versi lama. Setelah yakin, hapus versi lama; aplikasi akan menyarankannya saat dibuka.",
+        "Tool yang dipindahkan: Editor Subtitle (gestur video, undo/redo, draf otomatis, geser waktu), Ekstrak Subtitle, Rapikan Subtitle, Ubah Subtitle, Geser Waktu Subtitle, dan Info Video (MKV, MP4, MOV, AVI).",
+        "Baru: Editor ASS dengan render libass (karaoke dan animasi) dan font otomatis dari folder.",
+        "Menu Feedback dirombak, halaman Tentang dilengkapi What's New dan legal, serta ada popup update dan peringatan jika versi lama masih terpasang.",
+        "Catatan: ini versi alpha. Visualizer audio dari versi lama belum ada di versi native, dan pengaturan serta riwayat lama tidak ikut pindah. File hasil di folder pilihanmu tetap aman."
       ],
       "en": [
-        "New Shift Subtitle Timing tool: delay or advance subtitle timestamps for every row or a range of rows, with a preview before saving.",
-        "Subtitle Editor: a Shift timing menu in Settings (undoable) and an audio visualizer that shows the sound waveform, lets you mark Start/End, and add a new subtitle line that fits the sound.",
-        "Subtitle Editor: row navigation (jump to a specific number, to the first and last row), a confirmation before leaving including with the back button, and redesigned delete and leave dialogs.",
-        "The app reopens the Subtitle Editor if the system closed it while you were using it.",
-        "Fix: Extract Subtitles and Video Info failed to read files from Gallery, Recent, or Downloads. Error messages are also clearer.",
-        "Feedback now includes device info and goes through an intermediary server with rate limiting to prevent spam."
+        "Important: SakuToolbox is now a new native app. The \"Update now\" button downloads the new app, which installs separately instead of replacing this one. This old version will no longer be updated, so once you are sure, uninstall the old one.",
+        "Complete migration from React Native/Expo to a native Kotlin + Jetpack Compose app, rebuilt tool by tool with the same look. The app is also much smaller.",
+        "This app uses a different ID (id.sakuverse.sakutoolbox), so it can be installed side by side with the old version. Once you are sure, uninstall the old one; the app will suggest it when opened.",
+        "Tools carried over: Subtitle Editor (video gestures, undo/redo, automatic drafts, shift timing), Extract Subtitles, Clean Subtitles, Convert Subtitles, Shift Subtitle Timing, and Video Info (MKV, MP4, MOV, AVI).",
+        "New: ASS Editor with libass rendering (karaoke and animation) and fonts loaded automatically from a folder.",
+        "A redesigned Feedback menu, an About page with What's New and legal links, plus an update popup and a warning when the old version is still installed.",
+        "Note: this is an alpha. The audio visualizer from the old version is not in the native version yet, and old settings and history do not carry over. Files saved to the folder you chose are safe."
       ]
     }
   },
