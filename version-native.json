@@ -12,6 +12,7 @@
     "download_url": "https://github.com/Mindsetmot/sakutoolbox-site/releases/latest/download/SakuToolbox.apk",
     "file_size": 18467283,
     "md5": "a969d23c76210e3c85ae5d0293195785",
+    "sha256": "a101d33df85fbb869e724a39d0ac131ded5b53f722970ec92d57ae87b6df403d",
     "changelog": {
       "id": [
         "Migrasi total dari React Native/Expo ke aplikasi native Kotlin + Jetpack Compose, dibangun ulang alat demi alat dengan tampilan yang tetap sama. Ukuran aplikasi juga jauh lebih kecil.",
